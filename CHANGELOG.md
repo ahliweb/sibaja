@@ -5,6 +5,12 @@ All notable changes to SIBAJA — Sistem Informasi Barang dan Jasa are documente
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Documentation: input validation and sanitization standard (`docs/standar-validasi-sanitasi-masukan.md`) with a pointer in `AGENTS.md`. Documentation only; no code or release change.
+
 ## [2.0.0] — 2026-04-30
 
 ### Added

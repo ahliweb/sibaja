@@ -267,6 +267,10 @@ This is a presenter route catch-all issue. Use `/new` instead of `/create` for f
 ### Database connection refused
 Wait for MariaDB health check: `docker compose ps` → db must show "healthy"
 
+## Documentation
+
+- [Input Validation and Sanitization Standard](docs/standar-validasi-sanitasi-masukan.md) — rules for validating, normalizing, encoding, and sanitizing untrusted input (Indonesian).
+
 ## License
 
 MIT — see [LICENSE](LICENSE) file.
