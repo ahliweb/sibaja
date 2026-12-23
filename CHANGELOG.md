@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+
+- `composer.lock` only (`composer.json` unchanged): `codeigniter4/framework` 4.7.2 → 4.7.7, `phpoffice/phpspreadsheet` 5.7.0 → 5.13.0, `dompdf/dompdf` 3.1.5 → 3.1.6 and `masterminds/html5` 2.10.0 → 2.13.0, with the packages they pull in. `composer audit` lists 42 entries before and none after, two of them critical in the framework. Run `composer install` after updating.
+
 ### Added
 
 - Documentation: input validation and sanitization standard (`docs/standar-validasi-sanitasi-masukan.md`) with a pointer in `AGENTS.md`. Documentation only; no code or release change.
